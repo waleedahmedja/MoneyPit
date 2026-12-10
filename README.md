@@ -14,7 +14,7 @@
 ### The personal finance tracker that keeps your money business yours.
 **Record a purchase in seconds. See your month at a glance. Keep a personal charity target.** No accounts, no ads, no cloud, no analytics, and no internet permission at all.
 
-[**Get started**](#-getting-started) &nbsp;|&nbsp; [**Features**](#-features) &nbsp;|&nbsp; [**How it works**](#-how-it-works) &nbsp;|&nbsp; [**Learn the code**](EXPLAIN.md) &nbsp;|&nbsp; [**Contribute**](CONTRIBUTING.md)
+[**Get started**](#-getting-started) &nbsp;|&nbsp; [**Features**](#-features) &nbsp;|&nbsp; [**How it works**](#-how-it-works) &nbsp;|&nbsp; [**Contribute**](CONTRIBUTING.md)
 
 </div>
 
