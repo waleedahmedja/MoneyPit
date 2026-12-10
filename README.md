@@ -245,33 +245,6 @@ app/src/main/java/com/waleedahmedja/moneypit/
         charity/ settings/ onboarding/        one folder per feature
 app/src/main/assets/legal/                    Privacy Policy, Terms, licences (offline)
 ```
-
-</details>
-
-## 📚 Learn from the code
-
-New to Android or Kotlin? **[EXPLAIN.md](EXPLAIN.md)** explains every file in plain English, traces
-one transaction from tap to saved data, walks through backup and restore, lists the bugs that were
-found and fixed, and has interview questions with answers.
-
-## 🗺️ Roadmap
-
-- [x] Expenses, income, categories and planned (future-dated) transactions
-- [x] Home dashboard, Activity history, Insights
-- [x] Personal charity tracker with month-end review
-- [x] Backup and restore with a safety snapshot
-- [x] Onboarding, 37 currencies, dark and light themes
-- [x] Privacy Policy, Terms of Use and licences inside the app, offline
-- [ ] Encrypted backups (optional)
-- [ ] Recurring transactions
-- [ ] Per-category budgets
-- [ ] Export to CSV
-- [ ] Tablet and landscape layouts
-- [ ] More languages
-
-These are ideas, not promises. Have one of your own? [Open an issue](https://github.com/waleedahmedja/MoneyPit/issues).
-
-<details>
 <summary><b>⚠️ Known limitations</b></summary>
 
 - Figures refresh when data changes or the app is reopened, not at midnight while it stays open.
